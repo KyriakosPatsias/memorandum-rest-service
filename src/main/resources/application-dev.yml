@@ -1,0 +1,13 @@
+server:
+  port: 8082
+
+spring:
+  jpa:
+    generate-ddl: false
+  hibernate:
+    ddl-auto: update
+  datasource:
+    url: jdbc:h2:/opt/Memorandum/data/memorandumDb
+  h2:
+    console:
+      enabled: true

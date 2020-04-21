@@ -3,9 +3,11 @@ server:
 
 spring:
   jpa:
-    generate-ddl: False
-
-
+    generate-ddl: false
+  hibernate:
+    ddl-auto: update
+  datasource:
+    url: jdbc:h2:/opt/Memorandum/data/memorandumDb
   h2:
     console:
       enabled: true
