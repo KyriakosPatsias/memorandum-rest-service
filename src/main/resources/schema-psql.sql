@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS note  (
+  noteId SERIAL PRIMARY KEY,
+  title VARCHAR(250) NULL,
+  body VARCHAR NULL,
+  created_on TIMESTAMP,
+  updated_on TIMESTAMP
+);
